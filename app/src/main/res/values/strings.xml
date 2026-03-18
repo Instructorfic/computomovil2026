@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="imc_boton_calcular">Calcular</string>
+    <string name="imc_et_peso">Proporcione su peso (kg)</string>
+    <string name="imc_et_altura">Proporcione su altura (metros)</string>
+
+    <string name="imc_resultado">Tu IMC es: %1$s Categoría: %2$s</string>
+    <string name="imc_peso_bajo">Peso bajo</string>
+    <string name="imc_peso_normal">Peso normal</string>
+    <string name="imc_sobrepeso">Sobrepeso</string>
+    <string name="imc_obesidad">Obesidad</string>
+</resources>
